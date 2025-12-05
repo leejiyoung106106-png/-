@@ -1,0 +1,7 @@
+{
+  "name": "Bauhaus Air Grab",
+  "description": "A 3D gesture-controlled sorting game using MediaPipe and Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
